@@ -3,7 +3,7 @@
   "name": "ipbench-collector",
   "version": "0.2.1",
   "platform": "win-x64",
-  "file": "ipbench-collector-0.2.1-win-x64.zip",
+  "file": "https://github.com/Elycheng/ipbench-judge-15d/releases/download/judge-15d/ipbench-collector-0.2.1-win-x64.zip",
   "sha256": "c853505e4490915ba35eb1e0547b1e730be40a5b6481c40f5b76dff3cca36b73",
   "size": 57879753,
   "licenseRequired": true,
