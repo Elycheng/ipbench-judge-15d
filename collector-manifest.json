@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
   "name": "ipbench-collector",
-  "version": "0.2.1",
+  "version": "0.3.6",
   "platform": "win-x64",
-  "file": "https://github.com/Elycheng/ipbench-judge-15d/releases/download/judge-15d/ipbench-collector-0.2.1-win-x64.zip",
-  "sha256": "c853505e4490915ba35eb1e0547b1e730be40a5b6481c40f5b76dff3cca36b73",
-  "size": 57879753,
+  "file": "https://github.com/Elycheng/ipbench-judge-15d/releases/download/judge-15d/ipbench-collector-0.3.6-win-x64.zip",
+  "sha256": "4d4488273b19cfc91838c9923b3e908d929d41513b1303ef715ed0c6fc8790eb",
+  "size": 58027192,
   "licenseRequired": true,
   "entrypoint": "ipbench-collector.exe",
   "minWorkbench": "0.20.0"
